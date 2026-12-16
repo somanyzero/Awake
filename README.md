@@ -6,7 +6,7 @@
 
 macOS 13 Ventura и новее · Apple Silicon и Intel · Интерфейс на русском
 
-<img src="Docs/Awake.png" width="344" alt="Панель Awake с таймерами, выбором приложения и настройками питания">
+<img src="Docs/Awake.png" width="306" alt="Панель Awake с таймерами, выбором приложения">
 
 ## Начало работы
 
